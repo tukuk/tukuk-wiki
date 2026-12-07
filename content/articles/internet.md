@@ -5,8 +5,8 @@ EXCERPT: Global system of connected computer networks
 TAGS: technology, network
 SOURCE_URL: https://en.wikipedia.org/wiki/Internet
 SOURCE_TITLE: Internet
-PUBLISHED_AT: 2026-12-07T07:24:31.896Z
-UPDATED_AT: 2026-12-07T07:24:31.896Z
+PUBLISHED_AT: 2026-12-07T07:27:47.404Z
+UPDATED_AT: 2026-12-07T07:27:47.404Z
 LICENSE: CC BY-SA 4.0
 
 # Internet
