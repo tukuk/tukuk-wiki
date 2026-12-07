@@ -1,0 +1,12 @@
+{
+  "name": "tukuk-wiki",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A small, source-attributed public knowledge wiki with automated builds.",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "catalog": "node scripts/build-catalog.js",
+    "validate": "node scripts/validate.js",
+    "test": "node --test"
+  }
+}

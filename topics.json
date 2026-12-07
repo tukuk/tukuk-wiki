@@ -1,0 +1,22 @@
+[
+  { "id": "internet", "title": "Internet", "tags": ["technology", "network"] },
+  { "id": "solar-system", "title": "Solar System", "tags": ["astronomy", "space"] },
+  { "id": "earth", "title": "Earth", "tags": ["science", "planet"] },
+  { "id": "moon", "title": "Moon", "tags": ["astronomy", "space"] },
+  { "id": "mars", "title": "Mars", "tags": ["astronomy", "planet"] },
+  { "id": "sun", "title": "Sun", "tags": ["astronomy", "star"] },
+  { "id": "computer", "title": "Computer", "tags": ["technology", "computing"] },
+  { "id": "artificial-intelligence", "title": "Artificial intelligence", "tags": ["technology", "science"] },
+  { "id": "climate-change", "title": "Climate change", "tags": ["science", "climate"] },
+  { "id": "water", "title": "Water", "tags": ["science", "environment"] },
+  { "id": "photosynthesis", "title": "Photosynthesis", "tags": ["biology", "science"] },
+  { "id": "human-brain", "title": "Human brain", "tags": ["biology", "health"] },
+  { "id": "solar-energy", "title": "Solar energy", "tags": ["energy", "technology"] },
+  { "id": "biodiversity", "title": "Biodiversity", "tags": ["biology", "environment"] },
+  { "id": "volcano", "title": "Volcano", "tags": ["geology", "science"] },
+  { "id": "ocean", "title": "Ocean", "tags": ["earth", "environment"] },
+  { "id": "gravity", "title": "Gravity", "tags": ["physics", "science"] },
+  { "id": "electricity", "title": "Electricity", "tags": ["physics", "technology"] },
+  { "id": "bicycle", "title": "Bicycle", "tags": ["technology", "transport"] },
+  { "id": "library", "title": "Library", "tags": ["culture", "education"] }
+]
