@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T07:27:47.467Z",
+  "generatedAt": "2026-12-08T19:31:39.220Z",
   "articles": [
     {
       "slug": "internet",
@@ -12,6 +12,17 @@
       ],
       "sourceUrl": "https://en.wikipedia.org/wiki/Internet",
       "updatedAt": "2026-12-07T07:27:47.404Z"
+    },
+    {
+      "slug": "solar-system",
+      "title": "Solar System",
+      "excerpt": "Planetary system consisting of the Sun and objects orbiting it",
+      "tags": [
+        "astronomy",
+        "space"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Solar_System",
+      "updatedAt": "2026-12-08T19:31:39.117Z"
     }
   ]
 }
