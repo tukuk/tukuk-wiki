@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T22:27:16.073Z",
+  "generatedAt": "2026-12-11T00:10:52.632Z",
   "articles": [
     {
       "slug": "earth",
@@ -23,6 +23,17 @@
       ],
       "sourceUrl": "https://en.wikipedia.org/wiki/Internet",
       "updatedAt": "2026-12-07T07:27:47.404Z"
+    },
+    {
+      "slug": "moon",
+      "title": "Moon",
+      "excerpt": "Natural satellite orbiting Earth",
+      "tags": [
+        "astronomy",
+        "space"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moon",
+      "updatedAt": "2026-12-11T00:10:52.485Z"
     },
     {
       "slug": "solar-system",
