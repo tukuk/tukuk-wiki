@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T00:30:00.963Z",
+  "generatedAt": "2026-12-12T23:06:29.835Z",
   "articles": [
     {
       "slug": "earth",
@@ -56,6 +56,17 @@
       ],
       "sourceUrl": "https://en.wikipedia.org/wiki/Solar_System",
       "updatedAt": "2026-12-08T19:31:39.117Z"
+    },
+    {
+      "slug": "sun",
+      "title": "Sun",
+      "excerpt": "Star at the centre of the Solar System",
+      "tags": [
+        "astronomy",
+        "star"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sun",
+      "updatedAt": "2026-12-12T23:06:29.755Z"
     }
   ]
 }
