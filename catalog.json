@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T00:10:52.632Z",
+  "generatedAt": "2026-12-12T00:30:00.963Z",
   "articles": [
     {
       "slug": "earth",
@@ -23,6 +23,17 @@
       ],
       "sourceUrl": "https://en.wikipedia.org/wiki/Internet",
       "updatedAt": "2026-12-07T07:27:47.404Z"
+    },
+    {
+      "slug": "mars",
+      "title": "Mars",
+      "excerpt": "Fourth planet from the Sun",
+      "tags": [
+        "astronomy",
+        "planet"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mars",
+      "updatedAt": "2026-12-12T00:30:00.857Z"
     },
     {
       "slug": "moon",
