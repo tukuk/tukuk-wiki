@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T23:06:29.835Z",
+  "generatedAt": "2026-12-13T22:52:16.082Z",
   "articles": [
+    {
+      "slug": "computer",
+      "title": "Computer",
+      "excerpt": "Programmable machine that processes data",
+      "tags": [
+        "technology",
+        "computing"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Computer",
+      "updatedAt": "2026-12-13T22:52:15.749Z"
+    },
     {
       "slug": "earth",
       "title": "Earth",
